@@ -1,0 +1,5 @@
+com\mycompany\traficoaereo\HibernateUtil.class
+com\mycompany\traficoaereo\AeronaveDAO.class
+com\mycompany\traficoaereo\FrmAeronave.class
+com\mycompany\traficoaereo\TRAFICOAEREO.class
+com\mycompany\traficoaereo\Aeronave.class
